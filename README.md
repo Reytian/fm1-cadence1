@@ -107,7 +107,8 @@ CADENCE-1 是一套独立的乐理学习固件，思路取自 Tenuto，并把 FM
 
 - **下载**。最新的固件包是 [cadence-1-0.6.1.fwsc](https://github.com/Reytian/fm1-cadence1/releases/download/v0.6.1/cadence-1-0.6.1.fwsc)，各版本见 [Releases](https://github.com/Reytian/fm1-cadence1/releases)。
 - **先试听**。打开 [CADENCE-1 模拟器](https://reytian.github.io/fm1-cadence1/emu/)，不用下载：按 **Switch on** 开机，用鼠标按面板上的按钮和琴键。也可以在 [FM-1 Emulator](https://joakimeriksson.github.io/fm1-emu/) 选择 **Open .fwsc…**，打开下载的固件包。
-- **安装到 FM-1**。固件包适用于 M-VAVE FM-1。刷写前备份目前的固件与数据，可使用 [M-Flasher](https://github.com/jvitkauskas/m-flasher)。在已经运行兼容社区固件的 FM-1 上，可用数据线连接并运行下面的更新程序。它会显示识别到的设备，确认后才开始写入。更新程序在 [fm1-base](https://github.com/charlesvestal/fm1-base) 里，取和 `build.sh` 相同的版本：
+- **在网页里安装**。固件包适用于 M-VAVE FM-1。刷写前备份目前的固件与数据，可使用 [M-Flasher](https://github.com/jvitkauskas/m-flasher)。然后在电脑上用 Chrome 或 Edge 打开[安装页](https://reytian.github.io/fm1-cadence1/install/)，USB 连上 FM-1，按 **Install**。浏览器询问 MIDI 权限时选允许，写入时不要拔线。
+- **用更新程序安装**。在已经运行兼容社区固件的 FM-1 上，也可以用数据线连接，运行下面的更新程序。它会显示识别到的设备，确认后才开始写入。更新程序在 [fm1-base](https://github.com/charlesvestal/fm1-base) 里，取和 `build.sh` 相同的版本：
 
 ```sh
 git clone https://github.com/charlesvestal/fm1-base.git

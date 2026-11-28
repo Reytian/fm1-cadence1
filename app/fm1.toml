@@ -7,3 +7,5 @@ gen = ["../tools/piano_bank.py embed assets/piano.ulaw {gen}/piano_bank.h"]
 usb_audio_out = false
 tagline = "A pocket music theory trainer for M-VAVE FM-1."
 licence = "MPL-2.0"
+repo = "https://github.com/Reytian/fm1-cadence1"
+credits = "Built on fm1-base by Charles Vestal and felucca-bsp by Leo Kuroshita. The Grand Piano voice uses Salamander Grand Piano V3 by Alexander Holm (CC BY 3.0); the notation symbols come from Bravura and the text is set in Barlow (both SIL OFL 1.1)."
