@@ -2,3 +2,4 @@
 /app/build/
 /app/web/words/
 /core
+.DS_Store

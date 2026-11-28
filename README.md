@@ -2,6 +2,8 @@
 
 CADENCE-1 是一套独立的乐理学习固件，思路取自 Tenuto，并把 FM-1 的真琴键用作主要的作答方式。名字取自和声里的终止式（cadence），也指每天练习的节奏。0.5.0 以前叫 KeyStudy。**HOME** 进入学习，**SEQ** 进入练习。开机显示学习页，默认示例是 **Bm7**。
 
+固件包在 [Releases](https://github.com/Reytian/fm1-cadence1/releases/latest) 下载，安装方法见[试听与安装](#试听与安装)。介绍和演示视频见 [formelocale.studio](https://formelocale.studio/FM-1/CADENCE-1/)。
+
 ## 学习
 
 转动 **SELECT** 选择音名、音程、三和弦、七和弦或音阶。转动 **ALGORITHM** 选择类型，转动 **PRESETS** 更换根音。
@@ -103,7 +105,8 @@ CADENCE-1 是一套独立的乐理学习固件，思路取自 Tenuto，并把 FM
 
 ## 试听与安装
 
-- **先试听**。在 [FM-1 Emulator](https://joakimeriksson.github.io/fm1-emu/) 选择 **Open .fwsc…**，打开 [cadence-1-0.6.1.fwsc](dist/cadence-1-0.6.1.fwsc)。
+- **下载**。最新的固件包是 [cadence-1-0.6.1.fwsc](https://github.com/Reytian/fm1-cadence1/releases/download/v0.6.1/cadence-1-0.6.1.fwsc)，各版本见 [Releases](https://github.com/Reytian/fm1-cadence1/releases)。
+- **先试听**。在 [FM-1 Emulator](https://joakimeriksson.github.io/fm1-emu/) 选择 **Open .fwsc…**，打开下载的固件包。
 - **安装到 FM-1**。固件包适用于 M-VAVE FM-1。刷写前备份目前的固件与数据，可使用 [M-Flasher](https://github.com/jvitkauskas/m-flasher)。在已经运行兼容社区固件的 FM-1 上，可用数据线连接并运行下面的更新程序。它会显示识别到的设备，确认后才开始写入。更新程序在 [fm1-base](https://github.com/charlesvestal/fm1-base) 里，取和 `build.sh` 相同的版本：
 
 ```sh
@@ -112,7 +115,7 @@ git -C fm1-base checkout 3c4a57e
 python3 fm1-base/tools/fm1_install.py path/to/cadence-1-0.6.1.fwsc
 ```
 
-把 `path/to/` 换成固件包所在的位置，在本仓库的 CADENCE-1 目录里就是 `dist/`。运行过 `./build.sh` 的话，也可以直接用 `base/tools/fm1_install.py`。更新程序需要 `mido` 和 `python-rtmidi`。首次使用原厂固件或其他引导程序的机器，请按现有固件的安装路径操作。设备固件身份为 `FM-1_54000601`。文件校验值见 [SHA256SUMS](dist/SHA256SUMS)。
+把 `path/to/` 换成下载的固件包所在的位置；本仓库的 `dist/` 里也有同一个文件。运行过 `./build.sh` 的话，也可以直接用 `base/tools/fm1_install.py`。更新程序需要 `mido` 和 `python-rtmidi`。首次使用原厂固件或其他引导程序的机器，请按现有固件的安装路径操作。设备固件身份为 `FM-1_54000601`。文件校验值见 [SHA256SUMS](dist/SHA256SUMS)。
 
 0.6.1 已通过桌面模拟器的全部测试，并在一台 FM-1 真机上运行过。
 
