@@ -2,7 +2,7 @@
 
 CADENCE-1 是一套独立的乐理学习固件，思路取自 Tenuto，并把 FM-1 的真琴键用作主要的作答方式。名字取自和声里的终止式（cadence），也指每天练习的节奏。0.5.0 以前叫 KeyStudy。**HOME** 进入学习，**SEQ** 进入练习。开机显示学习页，默认示例是 **Bm7**。
 
-固件包在 [Releases](https://github.com/Reytian/fm1-cadence1/releases/latest) 下载，安装方法见[试听与安装](#试听与安装)。介绍和演示视频见 [formelocale.studio](https://formelocale.studio/FM-1/CADENCE-1/)。
+没有 FM-1 也可以先[在浏览器里试用](https://reytian.github.io/fm1-cadence1/emu/)，跑的是和真机相同的代码。固件包在 [Releases](https://github.com/Reytian/fm1-cadence1/releases/latest) 下载，安装方法见[试听与安装](#试听与安装)。介绍和演示视频见 [formelocale.studio](https://formelocale.studio/FM-1/CADENCE-1/)。
 
 ## 学习
 
@@ -106,7 +106,7 @@ CADENCE-1 是一套独立的乐理学习固件，思路取自 Tenuto，并把 FM
 ## 试听与安装
 
 - **下载**。最新的固件包是 [cadence-1-0.6.1.fwsc](https://github.com/Reytian/fm1-cadence1/releases/download/v0.6.1/cadence-1-0.6.1.fwsc)，各版本见 [Releases](https://github.com/Reytian/fm1-cadence1/releases)。
-- **先试听**。在 [FM-1 Emulator](https://joakimeriksson.github.io/fm1-emu/) 选择 **Open .fwsc…**，打开下载的固件包。
+- **先试听**。打开 [CADENCE-1 模拟器](https://reytian.github.io/fm1-cadence1/emu/)，不用下载：按 **Switch on** 开机，用鼠标按面板上的按钮和琴键。也可以在 [FM-1 Emulator](https://joakimeriksson.github.io/fm1-emu/) 选择 **Open .fwsc…**，打开下载的固件包。
 - **安装到 FM-1**。固件包适用于 M-VAVE FM-1。刷写前备份目前的固件与数据，可使用 [M-Flasher](https://github.com/jvitkauskas/m-flasher)。在已经运行兼容社区固件的 FM-1 上，可用数据线连接并运行下面的更新程序。它会显示识别到的设备，确认后才开始写入。更新程序在 [fm1-base](https://github.com/charlesvestal/fm1-base) 里，取和 `build.sh` 相同的版本：
 
 ```sh
